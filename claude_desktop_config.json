@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "openalex": {
+      "transport": "streamable-http",
+      "url": "https://your-cloud-run-url.run.app/mcp",
+      "description": "OpenAlex academic research API for finding papers, authors, and citations"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+INFO:     Started server process [4003]
+INFO:     Waiting for application startup.
+2025-11-04 15:16:11,932 - server - INFO - Starting OpenAlex MCP Server on port 8080
+2025-11-04 15:16:11,932 - server - INFO - Polite pool enabled with mailto: your-email@williamscollege.edu
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+2025-11-04 15:18:12,305 - mcp_handler - INFO - Executing tool: search_works with params: {'query': 'climate change', 'limit': 2, 'publication_year': '2023'}
+2025-11-04 15:18:12,430 - httpx - INFO - HTTP Request: GET https://api.openalex.org/works?search=climate%20change&per-page=2&page=1&filter=publication_year%3A2023&sort=relevance_score%3Adesc&mailto=your-email%40williamscollege.edu "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58626 - "POST /mcp HTTP/1.1" 200 OK
